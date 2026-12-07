@@ -1,4 +1,4 @@
-![DBX screen 100](https://github.com/user-attachments/assets/64754f74-f33d-4d74-b093-901a24a3e25a)
+<img width="488" height="798" alt="BDX-909 120 screen 150pr" src="https://github.com/user-attachments/assets/3a7a36b3-0ade-46d9-8bb7-a0647c9f9c20" />
 
 **X2 PARAMETERS**
 
